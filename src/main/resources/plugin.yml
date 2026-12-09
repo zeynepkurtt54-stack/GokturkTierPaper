@@ -1,0 +1,13 @@
+name: GokturkTierPaper
+version: 1.0.0
+main: com.gokturk.tier.GokturkTierPlugin
+api-version: '1.21'
+author: Gokturk
+commands:
+  tier:
+    description: Tier siralamasini ve ilerlemeni gosterir.
+    usage: /tier
+  tierver:
+    description: Bir oyuncuya tier verir (OP).
+    usage: /tierver <oyuncu> <rank>
+    
